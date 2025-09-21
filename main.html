@@ -1,0 +1,203 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike Shoes Website</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="css/style-home.css">
+    <link rel="stylesheet" href="font/fontawesome-free-6.5.2-web/css/all.css">
+</head>
+<body>
+    <div class="body_items">
+        <div class="item_1">
+            <img src="images/6.png" alt="">
+        </div>
+        <div class="item_2">
+            <img src="images/logo.png" alt="">
+        </div>
+        <div class="just_do_it">
+            <p>Just
+               Do
+               It
+            </p>
+        </div>
+    </div>    
+    <div class="container">
+        <nav>
+            <div class="left_nav">
+                <div class="nav_logo">
+                    <a href="main.html"class="logo">
+                        <img src="images/logo.png" alt="">
+                    </a>
+                </div>
+                <div class="nav_menu">
+                    <ul>
+                        <li>
+                            <a href="listhtml/list.html" class="link">ALL SHOES</a>
+                            <div class="link_border"></div>
+                        </li>
+                        <li>
+                            <a href="listhtml/basketball.html" class="link">BASKETBALL</a>
+                            <div class="link_border"></div>
+                        </li>
+                        <li>
+                            <a href="listhtml/football.html" class="link">FOOTBALL</a>
+                            <div class="link_border"></div>
+                        </li>
+                        <li>
+                            <a href="listhtml/gym.html" class="link">GYM</a>
+                            <div class="link_border"></div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input 
+                type="text"
+                class="search"
+                placeholder="Search ..."
+                />
+             </div>
+        <div class="right_nav">
+                <div class="dropdown">
+                    <div class="menu_bars" onclick="myMenuFunction()">
+                        <div class="menu_bars_btn">
+                          <img src="images/bar.png" class="bar_1">
+                          <img src="images/bar.png" class="bar_2">
+                        </div>
+                        <div class="nav_dropdown_menu" id="navDropdownMenu">
+                           <ul>
+                             <li>
+                                 <a href="#" class="link">HOME</a>
+                                 <div class="link_border"></div>
+                             </li>
+                             <li>
+                                 <a href="#" class="link">KIDS</a>
+                                 <div class="link_border"></div>
+                             </li>
+                             <li>
+                                 <a href="#" class="link">MEN</a>
+                                 <div class="link_border"></div>
+                             </li>
+                             <li>
+                                 <a href="#" class="link">WOMEN</a>
+                                 <div class="link_border"></div>
+                             </li>
+                           </ul>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="main">
+            <div class="left_col">
+                <div class="shoe_title">
+                    <p>Nike Air Jordan</p>
+                </div>
+                <div class="line">
+                    <hr>
+                </div>
+                <div class="shoe_description">
+                    <p>Đôi giày Air Jordan đầu tiên được sản xuất cho cầu thủ bóng rổ Michael Jordan trong thời gian thi đấu cho 
+                        Chicago Bulls vào cuối năm 1984 và ra mắt công chúng vào ngày 1 tháng 4 năm 1985. 
+                        Đôi giày được thiết kế cho Nike bởi Peter Moore, Tinker Hatfield và Bruce Kilgore.</p>
+                </div>
+                <!--<div class="cart">
+                    <button class="cart_btn">Add To Cart</button>
+                    <p class="price">$197.99</p>
+                </div>-->
+                <div class="shop_box">
+                    <div class="shop_item_container">
+                        <div class="shoe_img_box">
+                             <img src="images/2.png" class="shoe_img">
+                        </div>
+                        <div class="shoe_name_price">
+                             <h3>Nike Air Max</h3>
+                             <p></p>
+                        </div>
+                        <div class="add_to_shop">
+                            <i class="bx bx-cart"></i>
+                        </div>
+                    </div>
+                    <div class="shop_item_container">
+                        <div class="shoe_img_box">
+                             <img src="images/4.png" class="shoe_img">
+                        </div>
+                        <div class="shoe_name_price">
+                             <h3>Nike Air Max</h3>
+                             <p>$169.99</p>
+                        </div>
+                        <div class="add_to_shop">
+                            <i class="bx bx-cart"></i>
+                        </div>
+                    </div>
+                    <div class="shop_item_container">
+                        <div class="shoe_img_box">
+                             <img src="images/3.png" class="shoe_img">
+                        </div>
+                        <div class="shoe_name_price">
+                             <h3>Nike Air Force</h3>
+                             <p>$172.99</p>
+                        </div>
+                        <div class="add_to_shop">
+                            <i class="bx bx-cart"></i>
+                        </div>
+                    </div>
+                </div>
+        </div>
+            <div class="right_col">
+                <img src="images/1.png" class="featured_img" alt="">
+                <div class="shopping_cart_btn">
+                    <i class="bx bx-cart"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="AAA">
+         <div class="row">
+           <div class="footer-col">
+             <h4>company</h4>
+             <ul>
+               <li><a href="#">about us</a></li>
+               <li><a href="#">our services</a></li>
+               <li><a href="#">privacy policy</a></li>
+               <li><a href="#">affiliate program</a></li>
+             </ul>
+           </div>
+           <div class="footer-col">
+             <h4>get help</h4>
+             <ul>
+               <li><a href="#">FAQ</a></li>
+               <li><a href="#">shipping</a></li>
+               <li><a href="#">returns</a></li>
+               <li><a href="#">order status</a></li>
+               <li><a href="#">payment options</a></li>
+             </ul>
+           </div>
+           <div class="footer-col">
+             <h4>online shop</h4>
+             <ul>
+               <li><a href="#">watch</a></li>
+               <li><a href="#">bag</a></li>
+               <li><a href="#">shoes</a></li>
+               <li><a href="#">dress</a></li>
+             </ul>
+           </div>
+           <div class="footer-col">
+             <h4>follow us</h4>
+             <div class="social-links">
+               <a href="#"><i class="fa-brands fa-facebook"></i></a>
+               <a href="#"><i class="fab fa-twitter"></i></a>
+               <a href="#"><i class="fab fa-instagram"></i></a>
+               <a href="#"><i class="fab fa-linkedin-in"></i></a>
+             </div>
+           </div>
+         </div>
+        </div>
+     </footer>
+    </body>
+</html>
